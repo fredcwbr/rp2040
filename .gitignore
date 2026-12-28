@@ -1,0 +1,29 @@
+# Build outputs
+build/
+cmake-build-*/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+
+# Generated virtual SD images & test artifacts (up to 2 GiB sparse)
+images/
+*.img
+*.dsk
+*.DSK
+*.bin
+*.uf2
+*.elf
+
+# Logs, waveforms, and editor backups
+*.log
+*.vcd
+*.fst
+*~
+*.bak
+*.swp
+.DS_Store
+__pycache__/
+*.pyc
